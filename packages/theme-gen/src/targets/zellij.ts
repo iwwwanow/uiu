@@ -1,6 +1,8 @@
 // zellij (формат тем 0.42+: компоненты UI, а не 8 цветов). Ставится в
 // ~/.local/share/uiu/zellij/uiu.kdl; dotfiles: theme_dir на этот каталог + theme "uiu".
 // Тема читается только при старте сервера сессии — см. CLAUDE.md в dotfiles.
+// Нужен zellij 0.46+ (ставит Ansible, iwwwanow_infrastructure, роль workstation): в 0.44
+// при simplified_ui через-одну вкладки красились ribbon_unselected.emphasis_1 — у нас чёрный.
 //
 // Компоненты (у каждого base — текст/линия, background, emphasis_0…3 — выделенные части):
 //   text_*      текст плагинов, фон баров (tab-bar, status-bar)
