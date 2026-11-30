@@ -3,6 +3,7 @@ import { base16 } from "./base16";
 import { delta } from "./delta";
 import { dunst } from "./dunst";
 import { ghostty } from "./ghostty";
+import { gtk3 } from "./gtk3";
 import { nvimColors, nvimInit, nvimLualine } from "./nvim";
 import { tofi } from "./tofi";
 import { vhs } from "./vhs";
@@ -13,6 +14,7 @@ import { zellij } from "./zellij";
 export const TARGETS: Record<string, (t: Theme) => string> = {
   "themes/ghostty/uiu.conf": ghostty,
   "themes/waybar/colors.css": waybar,
+  "themes/gtk3/colors.css": gtk3,
   "themes/zellij/uiu.kdl": zellij,
   "themes/base16/uiu.yaml": base16,
   "themes/delta/uiu.gitconfig": delta,

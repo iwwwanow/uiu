@@ -2,6 +2,7 @@
 # Ставит тему uiu в постоянное место по XDG, на которое ссылаются dotfiles:
 #   ~/.local/share/uiu/ghostty/uiu.conf    ← themes/ghostty/uiu.conf
 #   ~/.local/share/uiu/waybar/colors.css   ← themes/waybar/colors.css
+#   ~/.local/share/uiu/gtk3/colors.css     ← themes/gtk3/colors.css (gtklock + gtkgreet)
 #   ~/.local/share/uiu/zellij/uiu.kdl      ← themes/zellij/uiu.kdl
 #   ~/.local/share/uiu/base16/uiu.yaml     ← themes/base16/uiu.yaml (для tinty)
 #   ~/.local/share/uiu/delta/uiu.gitconfig ← themes/delta/uiu.gitconfig ([include] в .gitconfig)
@@ -34,6 +35,7 @@ done
 FILES=(
   "ghostty/uiu.conf"
   "waybar/colors.css"
+  "gtk3/colors.css"
   "zellij/uiu.kdl"
   "base16/uiu.yaml"
   "delta/uiu.gitconfig"

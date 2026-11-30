@@ -8,7 +8,9 @@ import { loadTheme, REPO_ROOT } from "../src/theme";
 import { contrast } from "../src/color";
 import { TARGETS } from "../src/targets";
 import { ghostty } from "../src/targets/ghostty";
-import { gtkName, waybar } from "../src/targets/waybar";
+import { gtkName } from "../src/targets/gtk";
+import { gtk3 } from "../src/targets/gtk3";
+import { waybar } from "../src/targets/waybar";
 import { COMPONENTS, zellij } from "../src/targets/zellij";
 import { base16, SLOTS } from "../src/targets/base16";
 import { delta } from "../src/targets/delta";
@@ -73,6 +75,24 @@ describe("waybar", () => {
     const defs = out.split("\n").filter((l) => l.startsWith("@define-color"));
     expect(defs.length).toBe(t.roles.size);
     for (const l of defs) expect(l).toMatch(/^@define-color uiu_[a-z0-9_]+ #[0-9a-f]{6};$/);
+  });
+});
+
+describe("gtk3", () => {
+  const out = gtk3(t);
+
+  test("snapshot", () => expect(out).toMatchSnapshot());
+
+  test("one @define-color per role, valid GTK syntax", () => {
+    const defs = out.split("\n").filter((l) => l.startsWith("@define-color"));
+    expect(defs.length).toBe(t.roles.size);
+    for (const l of defs) expect(l).toMatch(/^@define-color uiu_[a-z0-9_]+ #[0-9a-f]{6};$/);
+  });
+
+  // разбор GTK проверен у waybar: файл отличается только заголовком
+  test("same colors as waybar", () => {
+    const defs = (s: string) => s.split("\n").filter((l) => l.startsWith("@define-color"));
+    expect(defs(out)).toEqual(defs(waybar(t)));
   });
 });
 
