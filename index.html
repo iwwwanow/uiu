@@ -6,11 +6,11 @@
   <meta name="theme-color" content="#e0e0e0" />
 
   <title>owo — iwwwanow / uiu</title>
-  <meta name="description" content="owo styles copied 1:1: tokens, typography, grid, hr, borders, media card. The design language of iwwwanow.ru." />
+  <meta name="description" content="owo design system styles: tokens, typography, grid, hr, borders, media card. The design language of iwwwanow.ru." />
 
   <meta property="og:type" content="website" />
   <meta property="og:title" content="owo — iwwwanow / uiu" />
-  <meta property="og:description" content="owo styles copied 1:1: tokens, typography, grid, hr, borders, media card." />
+  <meta property="og:description" content="owo design system styles: tokens, typography, grid, hr, borders, media card." />
   <meta property="og:url" content="https://iwwwanow.github.io/uiu/" />
   <meta property="og:image" content="https://iwwwanow.github.io/uiu/og.png?v=__VERSION__" />
   <meta property="og:image:type" content="image/png" />
@@ -70,12 +70,9 @@
       <div class="grid__right-content">
         <p>
           Styles of <a href="https://github.com/iwwwanow/owo">owo</a> — the engine behind
-          <a href="https://iwwwanow.ru">iwwwanow.ru</a> — copied 1:1. Nothing here is
-          re-styled: this page itself is built only from owo classes and tags.
-        </p>
-        <p>
-          The few places where the kit differs from owo are collected in one block at the
-          end of owo.css, each with a link to the matching note in owo's backlog.
+          <a href="https://iwwwanow.ru">iwwwanow.ru</a> — are authored here: this file is
+          the source of truth, consumed by owo as /static/uiu/owo.css. This page itself is
+          built only from owo classes and tags.
         </p>
         <p>
           Components generated on top of owo live on a separate page:
@@ -149,11 +146,11 @@
 
       <div class="grid__left-content">
         <p>
-          One typeface for everything: Roboto Condensed 400, 700, italic 300 and italic 700,
-          set on * with "Helvetica Neue Condensed" as fallback. owo also imports regular
-          Roboto, but no rule uses it. Root font-size is 62.5%, so 1rem = 10px and tags size
-          themselves in em off the root. Below 444px the root grows to 72% and h1 / h2
-          shrink.
+          One typeface for headings and UI: Roboto Condensed 400, 700, italic 300 and
+          italic 700, set on * with "Helvetica Neue Condensed" as fallback. Body
+          paragraphs use regular Roboto 400. Root font-size is 62.5%, so 1rem = 10px and
+          tags size themselves in em off the root. Below 444px the root grows to 72% and
+          h1 / h2 shrink.
         </p>
       </div>
 
@@ -175,7 +172,7 @@
       <h6 class="grid__left-content">h6 — 1.4em · italic 300 · labels, badges</h6>
       <div class="grid__right-content"><h6>Heading six</h6></div>
 
-      <h6 class="grid__left-content">p — 1.6em · 400 · line-height 2.4rem</h6>
+      <h6 class="grid__left-content">p — 1.6em · Roboto 400 · line-height 2.4rem</h6>
       <div class="grid__right-content">
         <p>Художник. Цифровая живопись, цифровой коллаж, цифровая фотография, традиционная живопись и рисунок. Код.</p>
         <p>The quick brown fox jumps over the lazy dog.</p>
@@ -184,19 +181,15 @@
       <h6 class="grid__left-content">a — BLUE · underline on hover</h6>
       <div class="grid__right-content"><p><a href="#typography">telegram</a></p></div>
 
-      <h6 class="grid__left-content">pre / code — LIGHT background · "Roboto Mono", monospace</h6>
+      <h6 class="grid__left-content">pre / code — LIGHT background · Roboto Condensed</h6>
       <div class="grid__right-content">
         <pre><code>function render(el) {
   return el.outerHTML;
 }</code></pre>
-        <p>Inline: run <code>scripts/sync-owo.sh</code> after owo changes.</p>
+        <p>Inline: run <code>git submodule update --init</code> after cloning.</p>
         <p>
-          Roboto Mono is not loaded by owo, so code falls back to the system monospace.
-        </p>
-        <p>
-          Differs from owo: there code is 1.6em, which compounds inside a p (25.6px).
-          Here pre is 1.6rem and code is 1em. See owo
-          docs/backlog/2026-10-24_code-font-size-compounds.md.
+          Inline code inside a paragraph keeps the paragraph size: pre is 1.6rem and
+          code is 1em, so code no longer compounds inside p or headings.
         </p>
       </div>
     </div>

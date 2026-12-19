@@ -30,7 +30,7 @@ describe("palette", () => {
     }
   });
 
-  // пока owo.css генерируется из owo, ступени дублируют его токены — они обязаны совпадать
+  // ступени палитры дублируют токены owo.css — они обязаны совпадать
   test("steps that mirror owo tokens equal them", () => {
     const pairs = {
       "--GRAY-100": "--WHITE",
