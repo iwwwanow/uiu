@@ -1,7 +1,6 @@
 /* =====================================================
    iwwwanow / uiu  v__VERSION__
-   owo.css          — owo styles copied 1:1 (scripts/sync-owo.sh),
-                      plus a marked "deviations" block at the end
+   owo.css          — owo design system styles (source of truth)
    ai-generated.css — AI-generated components on top of owo
    ===================================================== */
 @import url("owo.css?v=__VERSION__");
